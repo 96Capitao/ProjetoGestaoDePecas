@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Peças Automotivas</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="pecas.html" class="active">⚙️ Peças</a>
+            <a href="veiculos.html">🚗 Veículos</a>
+            <a href="clientes.html">👥 Clientes</a>
+            <a href="vendas.html">💰 Vendas</a>
+            <a href="compatibilidade.html">🔗 Compatibilidade</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Lista de Peças</h2>
+        
+        <button id="btn-adicionar-peca">➕ Adicionar Nova Peça</button>
+        
+        <div class="tabela-container">
+            <table id="tabela-pecas">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Descrição</th>
+                        <th>Preço Venda</th>
+                        <th>Estoque</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td colspan="6">Carregando peças...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="pecas.js"></script>
+</body>
+</html>
